@@ -1,4 +1,4 @@
-# Estudios de vivienda: Alemania (53 estudios abiertos de Aptología)
+# Estudios de vivienda: Alemania (54 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-alemania-635be/
 
@@ -29,6 +29,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Alquiler en Hamburg (Alemania) vs Matosinhos (Portugal): Matosinhos (Portugal) es 1,6 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-alemania-635be/comparar-alquiler-hamburg-de-vs-matosinhos-pt.html) | <https://www.aptologia.com/estudios/comparar-alquiler-hamburg-de-vs-matosinhos-pt> |
 | [Alquiler en Hamburg (Alemania) vs Porto (Portugal): Porto (Portugal) es 1,6 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-alemania-635be/comparar-alquiler-hamburg-de-vs-porto-pt.html) | <https://www.aptologia.com/estudios/comparar-alquiler-hamburg-de-vs-porto-pt> |
 | [Alquiler en Hamburg (Alemania) vs São Vicente (Portugal): São Vicente (Portugal) es 1,8 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-alemania-635be/comparar-alquiler-hamburg-de-vs-sao-vicente-pt.html) | <https://www.aptologia.com/estudios/comparar-alquiler-hamburg-de-vs-sao-vicente-pt> |
+| [Alquiler en Hamburg (Alemania) vs Vila Nova de Gaia (Portugal): Vila Nova de Gaia (Portugal) es 1,6 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-alemania-635be/comparar-alquiler-hamburg-de-vs-vila-nova-de-gaia-pt.html) | <https://www.aptologia.com/estudios/comparar-alquiler-hamburg-de-vs-vila-nova-de-gaia-pt> |
 | [Alquiler en Hamburg (Alemania): el m² cuesta 26 € cerca del centro de la oferta y 22 € de 5 a 10 km (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-alemania-635be/precio-segun-distancia-al-centro-alquiler-hamburg-alemania.html) | <https://www.aptologia.com/estudios/precio-segun-distancia-al-centro-alquiler-hamburg-alemania> |
 | [Alquiler en Hamburg (Alemania): precio mediano 790 € al mes y 24 € por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-alemania-635be/indice-precios-alquiler-hamburg-alemania.html) | <https://www.aptologia.com/estudios/indice-precios-alquiler-hamburg-alemania> |
 | [Alquiler en München (Alemania) por número de habitaciones: de 1.440 € (estudio o 1 habitación) a 1.939 € (2 habitaciones) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-alemania-635be/precio-por-habitaciones-alquiler-munich-alemania.html) | <https://www.aptologia.com/estudios/precio-por-habitaciones-alquiler-munich-alemania> |
